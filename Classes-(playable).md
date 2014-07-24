@@ -18,6 +18,7 @@ Extra Information:"You earn a fair salary, higher than the lawbreakers but lower
 
 
 Salary: £150
+
 Description: "You are a police officer. Your role is to protect the citizens and lock up any troublemakers."
 
 Class Rules: "You have high authority, so don't abuse your power."
