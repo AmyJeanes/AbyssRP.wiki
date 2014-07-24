@@ -20,6 +20,10 @@ Extra Information:"You earn a fair salary, higher than the lawbreakers but lower
 * Keys
 
 
+### Max number of players
+
+Max Players: No Limit
+
 ## Officer
 
 ### Ingame info
@@ -47,6 +51,10 @@ Extra Information:"Arrest/Unarrest Players with your special baton. Press F3 to 
 * Knife
 
 
+### Max number of players
+
+Max Players: 5
+
 
 ## Car dealer
 
@@ -68,6 +76,11 @@ Extra Information:"Press F3 to access the car dealer menu"
 * Gravity Gun
 * Camera 
 * Keys
+
+
+### Max number of players
+
+Max Players: No Limit
 
 
 ## Thief
@@ -95,6 +108,11 @@ Extra Information:"You can also use your knife to mug citizens, but this is not 
 * Knife
 
 
+### Max number of players
+
+Max Players: No Limit
+
+
 ## Assassin
 
 ### Ingame info
@@ -116,6 +134,11 @@ Extra Information: "People can request a hit, which you can accept or reject"
 * Camera 
 * Keys
 * M1911
+
+
+### Max number of players
+
+Max Players: 2
 
 
 ## Drug Dealer
@@ -140,6 +163,11 @@ Extra Information: "You can access the drug shop with F3."
 * Keys
 
 
+### Max number of players
+
+Max Players: 2
+
+
 ## Freerunner
 
 ### Ingame info
@@ -160,6 +188,12 @@ Extra Information: "You are like a citizen, but you can move faster and use obst
 * Gravity Gun
 * Camera 
 * Keys
+* Climb
+
+
+### Max number of players
+
+Max Players: No Limit
 
 
 ## Police chief
@@ -188,6 +222,12 @@ Extra Information: "Press F3 to access the Police menu"
 * RK95
 * Knife
 
+
+### Max number of players
+
+Max Players: 1
+
+
 ## Gun Dealer
 
 ### Ingame info
@@ -208,6 +248,11 @@ Extra Information: "You can access the gun shop with F3."
 * Gravity Gun
 * Camera 
 * Keys
+
+
+### Max number of players
+
+Max Players: 2
 
 
 ## Mayor
@@ -232,6 +277,11 @@ Extra Information: "You can view available actions via F3."
 * Keys
 
 
+### Max number of players
+
+Max Players: 1
+
+
 ## Medic
 
 ### Ingame info
@@ -253,3 +303,8 @@ Extra Information: "People can call for you via the F3 menu."
 * Camera 
 * Keys
 * Med Kit
+
+
+### Max number of players
+
+Max Players: No Limit
