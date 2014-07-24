@@ -116,5 +116,5 @@ Extra Information: "You can view available actions via F3."
 Salary: £150
 Description: "You are the medic. Your job is to heal those who have been injured."
 Class Rules: "Make sure to respond to 'medic' requests wherever possible."
-Extra Information: ""People can call for you via the F3 menu.""
+Extra Information: "People can call for you via the F3 menu."
 ```
