@@ -61,7 +61,7 @@ Description: "You are an assassin. Strike from the shadows and slip away undetec
 Class Rules: "You must be hired to kill, so don't randomly kill people."
 
 Extra Information: "People can request a hit, which you can accept or reject"
-```
+
 
 ## Drug Dealer
 
