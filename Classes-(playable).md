@@ -110,7 +110,7 @@ Extra Information:"You can also use your knife to mug citizens, but this is not 
 
 ### Max number of players
 
-Max Players: No Limit
+Max Players: 4
 
 
 ## Assassin
