@@ -12,6 +12,14 @@ Class Rules: "No specific rules, just follow the law."
 Extra Information:"You earn a fair salary, higher than the lawbreakers but lower than authority figures."
 
 
+### Starting Equipment
+
+* Hands
+* Gravity Gun
+* Camera
+* Keys
+
+
 ## Officer
 
 ### Ingame info
@@ -24,6 +32,20 @@ Description: "You are a police officer. Your role is to protect the citizens and
 Class Rules: "You have high authority, so don't abuse your power."
 
 Extra Information:"Arrest/Unarrest Players with your special baton. Press F3 to access the police menu"
+
+
+### Starting Equipment
+
+* Hands
+* Gravity Gun
+* Camera 
+* Keys
+* Arrest Stick
+* Taser
+* Glock 20
+* Mp5a5
+* Knife
+
 
 
 ## Car dealer
@@ -40,6 +62,14 @@ Class Rules: "Make sure to transfer ownership of the vehicle, This can be done b
 Extra Information:"Press F3 to access the car dealer menu"
 
 
+### Starting Equipment
+
+* Hands
+* Gravity Gun
+* Camera 
+* Keys
+
+
 ## Thief
 
 ### Ingame info
@@ -52,6 +82,17 @@ Description: "You are a thief. It is your 'job' to try and steal people's cash w
 Class Rules: "You don't have any rules, but be prepared to deal with the police if you get caught."
 
 Extra Information:"You can also use your knife to mug citizens, but this is not recommended."
+
+
+### Starting Equipment
+
+* Hands
+* Gravity Gun
+* Camera 
+* Keys
+* Pickpocket
+* Lock Pick
+* Knife
 
 
 ## Assassin
@@ -68,6 +109,15 @@ Class Rules: "You must be hired to kill, so don't randomly kill people."
 Extra Information: "People can request a hit, which you can accept or reject"
 
 
+### Starting Equipment
+
+* Hands
+* Gravity Gun
+* Camera 
+* Keys
+* M1911
+
+
 ## Drug Dealer
 
 ### Ingame info
@@ -80,6 +130,14 @@ Description: "You are a drug dealer. You illegally sell drugs to those who want 
 Class Rules: "You must actually deal drugs; you're not allowed to use this class just to buy yourself drugs."
 
 Extra Information: "You can access the drug shop with F3."
+
+
+### Starting Equipment
+
+* Hands
+* Gravity Gun
+* Camera 
+* Keys
 
 
 ## Freerunner
@@ -96,6 +154,14 @@ Class Rules: "You don't have any rules. You may choose to follow the law but you
 Extra Information: "You are like a citizen, but you can move faster and use obstacles to your aid."
 
 
+### Starting Equipment
+
+* Hands
+* Gravity Gun
+* Camera 
+* Keys
+
+
 ## Police chief
 
 ### Ingame info
@@ -110,6 +176,18 @@ Class Rules: "You must have a valid reason to issue a warrant or make someone wa
 Extra Information: "Press F3 to access the Police menu"
 
 
+### Starting Equipment
+
+* Hands
+* Gravity Gun
+* Camera 
+* Keys
+* Arrest Stick
+* Taser
+* Desert Eagle
+* RK95
+* Knife
+
 ## Gun Dealer
 
 ### Ingame info
@@ -122,6 +200,15 @@ Description: "You are a gun dealer. You sell guns to people to make your living.
 Class Rules: "You must actually deal guns; you're not allowed to use this class just to buy yourself weapons."
 
 Extra Information: "You can access the gun shop with F3."
+
+
+### Starting Equipment
+
+* Hands
+* Gravity Gun
+* Camera 
+* Keys
+
 
 ## Mayor
 
@@ -137,6 +224,14 @@ Class Rules: "You are of extremely high authority and you must never warrant/arr
 Extra Information: "You can view available actions via F3."
 
 
+### Starting Equipment
+
+* Hands
+* Gravity Gun
+* Camera 
+* Keys
+
+
 ## Medic
 
 ### Ingame info
@@ -149,3 +244,12 @@ Description: "You are the medic. Your job is to heal those who have been injured
 Class Rules: "Make sure to respond to 'medic' requests wherever possible."
 
 Extra Information: "People can call for you via the F3 menu."
+
+
+### Starting Equipment
+
+* Hands
+* Gravity Gun
+* Camera 
+* Keys
+* Med Kit
