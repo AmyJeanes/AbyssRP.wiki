@@ -6,8 +6,7 @@
 User picks up cash
 
 ### Returns
-player (player)
-Amount (int)
+player (player) , Amount (int)
 
 
 ## **RP-Payday** (SERVERSIDE)
@@ -16,8 +15,7 @@ Amount (int)
 User receives money from payday
 
 ### Returns
-player (player)
-Amount (int)
+player (player) , Amount (int)
 
 ## **RP-Menu** (SERVERSIDE)
 
@@ -25,7 +23,5 @@ Amount (int)
 User opens the (f3) menu
 
 ### Returns
-Sheet (Derma Element)
-X (int)
-y (int)
+Sheet (Derma Element) , X (int) , y (int)
 
