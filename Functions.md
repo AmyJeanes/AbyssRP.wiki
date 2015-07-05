@@ -17,6 +17,24 @@ pl:CountShipments() - Returns the amount of vehicles that the player
 
 pl:OwnedShipments() - Returns a table with shipments owned buy the player
 
-
 # Entity
+ent:SetPlayerOwner(ply) - Makes the entity owned by a specific player (ply = Player to be owner)
+
+ent:SetWorldOwner() - Makes the entity owned by the world
+
+ent:SetSharedOwner()
+
+ent:IsOwnable() - Returns if entity is ownable by a player
+
+ent:IsDoor() - Returns if the entity is a door
+
+ent:AllowedToOwn(ply) - Makes the entity possible to own by a specific player (ply = player able to own)
+
+ent:GetDoorOwner() - Returns the owner of the door
+
+ent:OwnedBy(ply)
+
+ent:Owned() - Return true if the entity is owned
+
+
 # MetaTable
