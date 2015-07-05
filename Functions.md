@@ -1,5 +1,6 @@
 # Player
 pl:RP_IsAdmin() - Returns true if they are admin
+
 pl:SellDoors(left) - Sells all doors (Left = If the player has left the server)
 pl:SellVehicles(left) - Sells all vehicles (Left = If the player has left the server)
 pl:CountDoors() - Returns the amount of doors that the player owns
