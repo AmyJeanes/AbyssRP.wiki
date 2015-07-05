@@ -84,7 +84,7 @@ Max Players: No Limit
 
 
 ## Thief
-![](https://sc-cdn.scaleengine.net/i/e94b95c2681abd1424bce790a8b87247.png)
+![Thief playermodel](http://tktprojects.esy.es/ss%2B(2015-07-05%2Bat%2B10.28.36).jpg)
 ### Ingame info
 
 
