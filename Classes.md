@@ -57,7 +57,7 @@ Max Players: 5
 
 
 ## Car dealer
-![](https://sc-cdn.scaleengine.net/i/4298f094b0ecd9f7facff56e8aa5a735.png)
+![Car Dealer playermodel](http://tktprojects.esy.es/ss%2B(2015-07-05%2Bat%2B10.24.39).jpg)
 ### Ingame info
 
 
