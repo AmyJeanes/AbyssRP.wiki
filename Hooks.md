@@ -1,27 +1,29 @@
 # Custom Hooks
 
-## **RP-PickupCash** (SERVERSIDE)
+## Serverside
 
-### Called when
+### **RP-PickupCash**
+
+#### Called when
 User picks up cash
 
-### Returns
+#### Returns
 player (player) , Amount (int)
 
 
-## **RP-Payday** (SERVERSIDE)
+### **RP-Payday**
 
-### Called when
+#### Called when
 User receives money from payday
 
-### Returns
+#### Returns
 player (player) , Amount (int)
 
-## **RP-Menu** (SERVERSIDE)
+### **RP-Menu**
 
-### Called when
+#### Called when
 User opens the (f3) menu
 
-### Returns
+#### Returns
 Sheet (Derma Element) , X (int) , y (int)
 
