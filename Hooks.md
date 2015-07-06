@@ -8,7 +8,7 @@
 User picks up cash
 
 #### Returns
-player (player) , Amount (int)
+player (player), Amount (int), owner (player)
 
 
 ### **RP-Payday**
